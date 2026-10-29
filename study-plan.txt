@@ -1,0 +1,19 @@
+MY AI STUDY PLANNER
+==================================================
+Student: talha
+AI learning goal: earn money
+Study days per week: 2
+Daily study hours: 2
+Total weekly study hours: 4
+
+PERSONALIZED STUDY PLAN
+--------------------------------------------------
+Day 1: 2 hour(s) - Study and practice toward earn money
+Day 2: 2 hour(s) - Study and practice toward earn money
+
+SUGGESTED WEEKLY ROUTINE
+--------------------------------------------------
+- Learn a new concept
+- Practice with a small exercise
+- Review what you learned
+- Write down questions for the next session
